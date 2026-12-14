@@ -141,7 +141,7 @@ flowchart LR
 
 ![Diagram of the build on Vercel: a browser reaches Vercel Firewall, then Vercel Services routing, which sends pages to the Next.js web app and API calls to the FastAPI and LangGraph API. The API uses Clerk for JWTs and roles, Neon Postgres with pgvector, Upstash Redis, and AI Gateway in front of Claude Haiku, Sonnet, and Opus. Traces go to OpenTelemetry and LangSmith; the evals run in CI and live with a spending cap.](docs/images/what-each-layer-became.svg)
 
-*Each production layer as a Vercel feature or a Marketplace service around one API.*
+*Vercel features and Marketplace services around one API, which runs the guardrails, agents and approvals in code.*
 
 | Layer | Where | Checked by |
 |---|---|---|
